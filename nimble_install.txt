@@ -1,0 +1,3719 @@
+      Info: Package cache path /home/fryorcraken/.nimble/pkgcache
+     Info:  Nimble data file "/home/fryorcraken/.nimble/nimbledata2.json" has been loaded.
+    Reading official package list
+    Reading official package list
+    Reading official package list
+    Reading official package list
+    Reading official package list
+    Reading official package list
+      Error Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.2.16
+        ...     1.2.18
+        ...     1.4.0
+        ...     1.4.2
+        ...     1.4.4
+        ...     1.4.6
+        ...     1.4.8
+        ...     1.6.0
+        ...     1.6.2
+        ...     1.6.4
+        ...     1.6.6
+        ...     1.6.8
+        ...     1.6.10
+        ...     1.6.12
+        ...     1.6.14
+        ...     1.6.16
+        ...     1.6.18
+        ...     1.6.20
+        ...     2.0.0
+        ...     2.0.2
+        ...     2.0.4
+        ...     2.0.6
+        ...     2.0.8
+        ...     2.0.10
+        ...     2.0.12
+        ...     2.0.14
+        ...     2.0.16
+        ...     2.2.0
+        ...     2.2.2
+        ...     2.2.4
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.2.16
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.2.16
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.2.16
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.2.18
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.4.0
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.4.2
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.4.4
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.4.6
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.4.8
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.0
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.2
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.4
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.6
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.8
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.10
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.12
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.14
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.16
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.18
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     1.6.20
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.0.0
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.0.2
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.0.4
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.0.6
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.0.8
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.0.10
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.0.12
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.0.14
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.0.16
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.2.0
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.2.2
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + https://github.com/vacp2p/mix #e45cd05
+        ... 	 -stew >= 0.3.0
+        ... 	 -chronos >= 4.0.3
+        ... 	 -nim >= 1.6.0
+        ... 	 -nimcrypto >= 0.6.0 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... 	 -nim >= 2.0.0
+        ... 	 -nimcrypto >= 0.6.0 & < 0.7.0
+        ... 	 -chronos >= 4.0.4
+        ... 	 -stew >= 0.4.0
+        ... Failed to find satisfiable solution:
+        ... Version selection analysis:
+        ... Package reprohashdeps:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package libp2p:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Package serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.9
+        ... Package chronos:
+        ...   No version selected!
+        ...   Available versions:
+        ...     4.0.4
+        ... Package secp256k1:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.0.3.2
+        ... Package https://github.com/vacp2p/nim-jwt.git:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #18f8378de52b241f321c1f9ea905456e89b95c6f
+        ... Package json_serialization:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.2
+        ... Package https://github.com/vacp2p/bearssl_pkey_decoder:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #21dd3710df9345ed2ad8bf8f882761e07863b8e0
+        ... Package https://github.com/vacp2p/mix:
+        ...   No version selected!
+        ...   Available versions:
+        ...     #e45cd05
+        ... Package metrics:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.2
+        ... Package nimcrypto:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.6.4
+        ... Package faststreams:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package dnsclient:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.4
+        ... Package stew:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.4.1
+        ... Package results:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.5.1
+        ... Package httputils:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.3.0
+        ... Package ngtcp2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.38.0
+        ... Package zlib:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.1.0
+        ... Package chronicles:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.11.0
+        ... Package nim:
+        ...   No version selected!
+        ...   Available versions:
+        ...     2.2.4
+        ... Package unittest2:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.4
+        ... Package quic:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.16
+        ... Package bearssl:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.6
+        ... Package websock:
+        ...   No version selected!
+        ...   Available versions:
+        ...     0.2.0
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+        ... Final error message:
+        ... Dependency resolution failed. Minimal set of conflicting dependencies:
+        ...  
+        ...  + nim >= 2.2.4 
+        ...  + libp2p #c3faabf5220d37822d0e7a9e40fe69515b368cb3
+nimble.nim(204)          processFreeDependenciesSAT
+
+    Error:  Unsatisfiable dependencies
+     Info:  Nimble data file "/home/fryorcraken/.nimble/nimbledata2.json" has been saved.
